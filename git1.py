@@ -1,1 +1,3 @@
-print('hello world я вношу изменения')
+
+print('hello я вношу изменения')
+
